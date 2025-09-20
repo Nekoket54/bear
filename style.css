@@ -1,0 +1,176 @@
+body{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: pink;
+}
+
+.head{
+    width: 400px;
+    height: 300px;
+    background-color: #a52a2c;
+    border-radius: 13%;
+    position: relative;
+    top: 1px;
+}
+.body{
+    width: 400px;
+    height: 300px;
+    background-color: #a52a2c;
+    border-radius: 13%;
+}
+.wooho1{
+    width: 130px;
+    height: 130px;
+    background-color: #4a2d2f;
+    border-radius: 50%;
+    position: relative;
+    top: -35px;
+    left: -31px;
+}
+.wooho2{
+    width: 130px;
+    height: 130px;
+    background-color: #4a2d2f;
+    border-radius: 50%;
+    position: relative;
+    top: -165px;
+    left: 305px;
+}
+.box1{
+    position: relative;
+    top: -222px;
+    left: 126px;
+}
+.eye1{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    position: relative;
+    top: 66px;
+    left: 123px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.centerOfTheEye1{
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    position: relative;
+    border-radius: 50%;
+    animation-name: eyes;
+    animation-duration: 3s;
+}
+.eye2{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    position: relative;
+    top: 16px;
+    left: -22px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.centerOfTheEye2{
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    position: relative;
+    border-radius: 50%;
+    animation-name: eyes;
+    animation-duration: 3s;
+}
+.mouth{
+    width: 150px;
+    height: 150px;
+    background-color: #7b4a10;
+    border-radius: 17%;
+    position: relative;
+
+}
+.nose{
+    width: 50px;
+    height: 26px;
+    background-color: #c46693;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: 17px;
+    left: 49px;
+}
+.hand1{
+    width: 160px;
+    height: 160px;
+    background-color: #4a2d2f;
+    border-radius: 50%;
+    position: relative;
+    top: 23px;
+    left: -77px;
+    animation-name: wave;
+    animation-duration: 4s;
+    animation-delay: 3s;
+}
+.hand2{
+    width: 160px;
+    height: 160px;
+    background-color: #4a2d2f;
+    border-radius: 50%;
+    position: relative;
+    top: -137px;
+    left: 318px;
+}
+.leg1{
+    width: 130px;
+    height: 130px;
+    background-color: #4a2d2f;
+    border-radius: 50%;
+    position: relative;
+    top: -65px;
+    left: -10px;
+}
+.leg2{
+    width: 130px;
+    height: 130px;
+    background-color: #4a2d2f;
+    border-radius: 50%;
+    position: relative;
+    top: -195px;
+    left: 280px;
+}
+
+@keyframes eyes{
+    0%{
+
+    }
+    50%{
+        width: 30px;
+        height: 30px;
+    }
+    100%{
+
+    }
+}
+@keyframes wave{
+    0%{
+
+    }
+    25%{
+        top: -124px;
+        left: -201px;
+    }
+    50%{
+        top: -124px;
+        left: -171px;
+    }
+    75%{
+        top: -124px;
+        left: -231px;
+    }
+    100%{
+
+    }
+}
